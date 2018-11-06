@@ -1,0 +1,6 @@
+## TL;DR
+* **Master** is the main production branch and as such you should **NEVER** push any changes to this branch, other than through a _pull request_ from the **Development** branch. This is the live version of the site.
+* **Development** is the main development branch and thusly contains the most up-to-date _"stable"_ version of the site. You should (generally) **NEVER** push any changes directly to this branch, other than through a _pull request_ from a **Feature Branch**.
+* **Feature Branch:** When developing a new feature, or modifying an old one, create a new feature-specific branch _(with an appropriate English name)_ and push any and all changes to this branch. 
+
+You can create a new branch by first _pulling_ any changes from the **Development** branch (which contains the most up-to-date version of the site) and then clicking on the list of branches in the bottom right of the Webstorm IDE (where it says `Git: Development`) before choosing `+ New Branch`. Once finished with your changes, create a _pull request_ from the **Feature Branch** to the **Development** branch.
