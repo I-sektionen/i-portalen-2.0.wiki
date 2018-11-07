@@ -1,6 +1,16 @@
 # Installing the Dev. Environment
 Written for OSX/Win. _If you're using a Linux Dist., you already know how to do all of this._
 
+- [1 Dependencies](#1-dependencies)
+	- [1.1 Git](#11-git)
+		- [1.1 Git | OSX](#11-git--osx)
+		- [1.1 Git | Windows](#11-git--windows)
+	- [1.2 Node.js](#12-nodejs)
+	- [1.3 Angular](#13-angular)
+- [2 IDE](#2-ide)
+	- [2.1 Webstorm](#21-webstorm)
+- [3 Project Setup](#3-project-setup)
+
 ***
 
 ## 1 Dependencies
