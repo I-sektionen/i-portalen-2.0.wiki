@@ -12,7 +12,7 @@ _Assigned: [@Isaksson98](https://github.com/Isaksson98) [@antmo646](https://gith
 
 ### Codename: ContentCreation
 * [ ] Structure code for undefined "happening" (articles + events + [?] are derivatives)
-* [ ] Live preview content creation tool (potential framework: https://github.com/Teradata/covalent-text-editor)
+* [ ] Live preview content creation tool (potential framework: https://github.com/Teradata/covalent-text-editor more inspiration: https://trello.com/c/4xrvNod1/1-markdown-editor-with-preview-for-articles-and-events)
 * [ ] Page for displaying a happening
 
 _Assigned: [@StahlErik](https://github.com/StahlErik) [@Eriwi](https://github.com/Eriwi) [@JacobKarlen](https://github.com/JacobKarlen) [@dhogberg](https://github.com/dhogberg)_ 
